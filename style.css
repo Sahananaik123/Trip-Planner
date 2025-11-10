@@ -1,0 +1,174 @@
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  margin: 0;
+  background: #f5f9ff;
+  background-image: url("travel.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.container {
+  width: 70%;
+  max-width: 1400px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px #0001;
+  background-image: url("adventure.jpg");
+  background-size: cover;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.6em;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+nav button {
+  background: none;
+  border: none;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 6px 16px;
+}
+
+nav button.active {
+  background: black;
+  color: #fff;
+}
+
+main {
+  margin-top: 12px;
+}
+
+.panel {
+  margin: 20px 0;
+  padding: 18px 14px;
+  border-radius: 10px;
+  background: #eef6ff;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, select {
+  margin-top: 3px;
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #dbeafe;
+}
+
+.btn {
+  background: black;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+  background: #1e4ed8;
+  transform: scale(1.03);
+}
+
+.ghost {
+  background: transparent;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+}
+
+.itinerary {
+  margin-top: 18px;
+}
+
+.saved-list {
+  margin: 12px 0;
+}
+
+.saved-item {
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 7px;
+  flex-wrap: wrap;
+}
+
+.map-box {
+  height: 220px;
+  overflow: hidden;
+  margin: 14px 0;
+  border-radius: 10px;
+}
+
+.info {
+  font-size: 15px;
+  color: #555;
+}
+
+.home-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 65vh;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.home-hero h1 {
+  font-size: 3.7em;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.home-hero p {
+  font-size: 1.8em;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.home-hero .btn {
+  font-size: 1em;
+  padding: 12px 20px;
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 16px;
+  }
+  .home-hero h1 {
+    font-size: 2.4em;
+  }
+  .home-hero p {
+    font-size: 1.2em;
+  }
+}
